@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=XDM
+GenericName=Download Manager
+Comment=Download accelerator and video downloader
+Exec=@HOME@/.local/opt/xdm-adwaita/xdm-app %U
+Icon=xdm-cloud-red
+Terminal=false
+Categories=Network;FileTransfer;
+Keywords=download;accelerator;video;hls;dash;
+MimeType=x-scheme-handler/xdm-app;
+StartupNotify=false
+StartupWMClass=io.local.XdmAdwaita
