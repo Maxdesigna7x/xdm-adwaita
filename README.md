@@ -2,6 +2,8 @@
 
 Versión personal para Linux x86_64. La interfaz en Python, GTK 4 y libadwaita se comunica mediante un puente Java con el motor de [Xtreme Download Manager 9.0.13](https://github.com/subhra74/xdm/releases/tag/9.0.13). Conserva los iconos personalizados del lanzador y la bandeja. Es un proyecto independiente del repositorio oficial.
 
+![Ventana principal de XDM Adwaita con filtros por estado y tipo de archivo](capturas/descargas.png)
+
 ## Restaurar en Arch Linux
 
 Cierra XDM desde el menú de la bandeja si está abierto. Instala las dependencias del sistema una vez.
